@@ -8,7 +8,11 @@
     {
       "file": "2026-11.jsonl",
       "reports": 2
+    },
+    {
+      "file": "2026-12.jsonl",
+      "reports": 1
     }
   ],
-  "total": 5
+  "total": 6
 }
